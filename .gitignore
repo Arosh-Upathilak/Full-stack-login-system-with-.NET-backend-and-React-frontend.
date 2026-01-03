@@ -1,0 +1,10 @@
+# backend
+backend/backend/bin
+backend/backend/obj
+backend/backend/Data/Migrations/
+backend/backend/appsettings.json
+backend/backend/appsettings.Development.json
+
+
+#frontend
+frontend/node_modules/
